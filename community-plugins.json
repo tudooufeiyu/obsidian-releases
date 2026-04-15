@@ -19276,5 +19276,13 @@
     "author": "Santi Younger",
     "description": "Calculate reading time estimates for selected text using your own reading speed in Words Per Minute.",
     "repo": "santiyounger/wpm-reading-time"
+  },
+    ,
+  {
+    "id": "double-view-highlight",
+    "name": "Double View Highlight",
+    "author": "Developer",
+    "description": "Highlight the corresponding section in preview view when cursor moves in source view (split/double view mode)",
+    "repo": "tudooufeiyu/double-view-highlight"
   }
 ]
